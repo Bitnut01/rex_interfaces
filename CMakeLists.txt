@@ -25,6 +25,8 @@ set(msg_files
   "msg/Wheel.msg"
   "msg/Wheels.msg"
   "msg/BatteryInfo.msg"
+  "msg/HotswapInfo.msg"
+  "msg/BlackMushroom.msg"
   "msg/SamplerFeedback.msg"
   "msg/CalibrateAxis.msg"
   "msg/RoboticArmControl.msg"
