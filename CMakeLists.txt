@@ -16,6 +16,7 @@ set(msg_files
   "msg/ManipulatorMqttMessage.msg"
   "msg/ProbeStatus.msg"
   "msg/RoverControl.msg"
+  "msg/RoverOrientation.msg"
   "msg/RoverStatus.msg"
   "msg/SamplerControl.msg"
   "msg/VescMotorCommand.msg"
